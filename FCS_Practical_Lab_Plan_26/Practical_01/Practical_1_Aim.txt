@@ -1,0 +1,37 @@
+FUNDAMENTALS OF COMPUTER SCIENCE (26CSE0107) - PRACTICAL FILE
+=============================================================================
+Practical No. : 1
+Student       : Yashika Goyal
+Roll No.      : 2610990939
+Group         : G-10 (Sem: 1st, BE CSE)
+Faculty       : Dr. Sunil Gupta (Associate Professor, CSE)
+University    : Chitkara University, Punjab
+
+AIM
+-----------------------------------------------------------------------------
+a) Installation: Configuration & Customisations of Linux
+b) Introduction to GCC compiler: Basics of GCC, Compilation of program,
+Execution of program
+c) Time stamping, Automating the execution using makefile
+
+CONCEPTS USED
+-----------------------------------------------------------------------------
+  - Installing Ubuntu on a VirtualBox virtual machine; updating and
+    customising Linux (theme, display, keyboard, time zone)
+  - GCC and its four stages: preprocessing, compilation, assembly and
+    linking; compiling and running C programs
+  - File time stamps (access, modify, change) with stat and touch;
+    automating the build with a makefile (make, make clean)
+
+FILES IN THIS FOLDER
+-----------------------------------------------------------------------------
+  Practical_1_commands.sh - commands used in this practical
+  Practical_1_Output.pdf - output screenshots / observations of this practical
+  Practical_1_Aim.txt - this file (aim and concepts used)
+
+HOW TO RUN
+-----------------------------------------------------------------------------
+Open a Linux terminal (Ubuntu) and run the commands of
+Practical_1_commands.sh one by one (bash Practical_1_commands.sh also works).
+Part A (installing Ubuntu in VirtualBox) is done through the VirtualBox
+window, so it is a manual step.

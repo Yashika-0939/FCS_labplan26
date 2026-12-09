@@ -1,0 +1,32 @@
+FUNDAMENTALS OF COMPUTER SCIENCE (26CSE0107) - PRACTICAL FILE
+=============================================================================
+Practical No. : 7
+Student       : Yashika Goyal
+Roll No.      : 2610990939
+Group         : G-10 (Sem: 1st, BE CSE)
+Faculty       : Dr. Sunil Gupta (Associate Professor, CSE)
+University    : Chitkara University, Punjab
+
+AIM
+-----------------------------------------------------------------------------
+To understand the basic concepts of version control and perform fundamental
+Git operations such as repository creation, staging, committing, and viewing
+commit history.
+
+CONCEPTS USED
+-----------------------------------------------------------------------------
+  - Version control and the three areas of Git: working directory, staging
+    area, repository
+  - git init, status, add, commit, diff
+  - git log, git log --oneline, git log --stat
+
+FILES IN THIS FOLDER
+-----------------------------------------------------------------------------
+  Practical_7_commands.sh - commands used in this practical
+  Practical_7_Output.pdf - output screenshots / observations of this practical
+  Practical_7_Aim.txt - this file (aim and concepts used)
+
+HOW TO RUN
+-----------------------------------------------------------------------------
+Open a Linux terminal (Ubuntu) and run the commands of
+Practical_7_commands.sh one by one (bash Practical_7_commands.sh also works).

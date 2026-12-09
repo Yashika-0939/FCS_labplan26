@@ -1,0 +1,33 @@
+FUNDAMENTALS OF COMPUTER SCIENCE (26CSE0107) - PRACTICAL FILE
+=============================================================================
+Practical No. : 9
+Student       : Yashika Goyal
+Roll No.      : 2610990939
+Group         : G-10 (Sem: 1st, BE CSE)
+Faculty       : Dr. Sunil Gupta (Associate Professor, CSE)
+University    : Chitkara University, Punjab
+
+AIM
+-----------------------------------------------------------------------------
+To create and manage a GitHub repository and synchronize local and remote
+repositories using basic Git commands.
+
+CONCEPTS USED
+-----------------------------------------------------------------------------
+  - Remote repository on GitHub and the remote name origin
+  - git push, git clone, git pull and git fetch
+  - Personal access token used instead of the account password
+
+FILES IN THIS FOLDER
+-----------------------------------------------------------------------------
+  Practical_9_commands.sh - commands used in this practical
+  Practical_9_Output.pdf - output screenshots / observations of this practical
+  Practical_9_Aim.txt - this file (aim and concepts used)
+
+HOW TO RUN
+-----------------------------------------------------------------------------
+Open a Linux terminal (Ubuntu) and run the commands of
+Practical_9_commands.sh one by one (bash Practical_9_commands.sh also works).
+Create the repository and a personal access token on the GitHub website first
+(see the comments at the top of the script). Edit the repository URL if your
+repository name is different.

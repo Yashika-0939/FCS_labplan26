@@ -1,0 +1,34 @@
+FUNDAMENTALS OF COMPUTER SCIENCE (26CSE0107) - PRACTICAL FILE
+=============================================================================
+Practical No. : 10
+Student       : Yashika Goyal
+Roll No.      : 2610990939
+Group         : G-10 (Sem: 1st, BE CSE)
+Faculty       : Dr. Sunil Gupta (Associate Professor, CSE)
+University    : Chitkara University, Punjab
+
+AIM
+-----------------------------------------------------------------------------
+To understand the basic concepts of cloud computing service models - IaaS,
+PaaS, and SaaS - and perform a simple cloud-based practical activity.
+
+CONCEPTS USED
+-----------------------------------------------------------------------------
+  - Cloud service models: IaaS, PaaS and SaaS, with examples (Google
+    Compute Engine, App Engine, Google Docs)
+  - A cloud virtual machine used through a Linux terminal
+  - Basic commands: pwd, ls, mkdir, cd, echo, cat
+
+FILES IN THIS FOLDER
+-----------------------------------------------------------------------------
+  Practical_10_commands.sh - commands used in this practical
+  Practical_10_Output.pdf - output screenshots / observations of this practical
+  Practical_10_Aim.txt - this file (aim and concepts used)
+
+HOW TO RUN
+-----------------------------------------------------------------------------
+Open a Linux terminal (Ubuntu) and run the commands of
+Practical_10_commands.sh one by one (bash Practical_10_commands.sh also
+works).
+Part A runs on a cloud VM terminal. The steps in the cloud console are listed
+as comments at the top of the script.

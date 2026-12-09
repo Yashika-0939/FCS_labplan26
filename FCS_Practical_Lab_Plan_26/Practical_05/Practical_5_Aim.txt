@@ -1,0 +1,34 @@
+FUNDAMENTALS OF COMPUTER SCIENCE (26CSE0107) - PRACTICAL FILE
+=============================================================================
+Practical No. : 5
+Student       : Yashika Goyal
+Roll No.      : 2610990939
+Group         : G-10 (Sem: 1st, BE CSE)
+Faculty       : Dr. Sunil Gupta (Associate Professor, CSE)
+University    : Chitkara University, Punjab
+
+AIM
+-----------------------------------------------------------------------------
+Write programs to create and manage processes using system calls such as
+fork(), exec(), and wait(). Study parent-child relationships and process
+lifecycle behaviour in Linux.
+
+CONCEPTS USED
+-----------------------------------------------------------------------------
+  - fork() creates a child process; return values in parent and child
+  - exec() replaces a process image; wait() collects the exit status of a
+    child
+  - Parent-child relationship with PID and PPID
+
+FILES IN THIS FOLDER
+-----------------------------------------------------------------------------
+  Practical_5_commands.sh - commands used in this practical
+  Practical_5_Output.pdf - output screenshots / observations of this practical
+  Practical_5_Aim.txt - this file (aim and concepts used)
+
+HOW TO RUN
+-----------------------------------------------------------------------------
+Open a Linux terminal (Ubuntu) and run the commands of
+Practical_5_commands.sh one by one (bash Practical_5_commands.sh also works).
+The three C programs are written by the script itself, so no editor is
+needed.
